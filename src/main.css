@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;600;700&display=swap');
+
+:root {
+  /* Paleta de Colores - Modo Claro (Default) */
+  --color-background: #FFF8F0; /* Crema claro */
+  --color-surface: #FFFFFF; /* Blanco para tarjetas y fondos */
+  --color-text-primary: #3D2B1F; /* Marrón oscuro */
+  --color-text-secondary: #7D6E63; /* Marrón grisáceo */
+  --color-accent: #FF8A65; /* Coral/Durazno */
+  --color-accent-hover: #FF7043; /* Coral más oscuro */
+  --color-border: #EFEBE9; /* Gris muy claro */
+  --color-success: #10B981;
+  --color-error: #EF4444;
+}
+
+/* Paleta de Colores - Modo Oscuro */
+.dark-mode {
+  --color-background: #1C1C1E; /* Casi negro */
+  --color-surface: #2C2C2E; /* Gris oscuro para tarjetas */
+  --color-text-primary: #F2F2F7; /* Blanco roto */
+  --color-text-secondary: #8E8E93; /* Gris medio */
+  --color-accent: #FF9F0A; /* Naranja brillante */
+  --color-accent-hover: #FFB340;
+  --color-border: #3A3A3C; /* Gris oscuro para bordes */
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  background-color: var(--color-accent);
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover { background-color: var(--color-accent-hover); }
